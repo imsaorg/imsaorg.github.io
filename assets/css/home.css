@@ -534,6 +534,4 @@ p.indent {
 }
 .top .bannerina { display: flex; align-items: center; }
 .top .top-right { margin-left: auto; }
-.burger { order: 99; margin-left: .75rem; }
-.top { z-index: 1000; }
 .top .burger { display: block !important; flex: none; }
