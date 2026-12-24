@@ -14,13 +14,47 @@
 <body>
 
   <header class="top top--trans">
-    <div class="wrap bannerina">
-      <a class="brand" href="#top" style="text-shadow: 30px black;">IMSA <span></span></a>
-      <div class="top-right">
-        <a class="btn tbook" href="/join/">Join us now</a>
-      </div>
-      <a class="btn" href="/announcements/">Announcements</a>
-      <a class="btn" href="/events/">Events</a>
+      <!-- Replace your whole <header>...</header> with everything in this file -->
+      <header class="top top--trans">
+        <div class="wrap bannerina">
+          <a class="brand" href="#top">IMSA <span></span></a>
+          <div class="top-right">
+            <a class="btn tbook" href="/join/">Join us now</a>
+          </div>
+
+          <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu">
+            <span></span><span></span><span></span>
+          </button>
+          <nav class="menu btn tbook" id="site-menu">
+            <a href="#top">Home</a>
+            <a href="/announcements/">Announcements</a>
+            <a href="/events/">Events</a>
+            <a href="/cadre/">Cadre</a>
+            <a href="/studyresources/"> Resources</a>
+            <a href="/join/">Join Us</a>
+          </nav>
+
+        </div>
+      </header>
+      <script>
+        (() => {
+          const btn = document.querySelector('.burger');
+          const menu = document.getElementById('site-menu');
+          const set = open => {
+            btn.setAttribute('aria-expanded', open);
+            menu.classList.toggle('open', open);
+          };
+          btn.addEventListener('click', () => set(!menu.classList.contains('open')));
+          menu.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
+          document.addEventListener('click', e => {
+            if (!btn.contains(e.target) && !menu.contains(e.target)) set(false);
+          });
+          document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && menu.classList.contains('open')) { set(false); btn.focus(); }
+          });
+        })();
+      </script>
+
     </div>
   </header>
 
@@ -149,8 +183,8 @@
           <ul class="fhours">
             <li><span>Events</span><span>52</span></li>
             <li><span>Members</span><span>430</span></li>
-            <li><span>Inititatives</span><span>7</span></li>
-            <li><span>Achievements</span><span>6</span></li>
+            <li><span>Followers on YouTube</span><span>1000+</span></li>
+            <li><span>Followers on LinkedIn</span><span>500+</span></li>
           </ul>
         </div>
       </div>
