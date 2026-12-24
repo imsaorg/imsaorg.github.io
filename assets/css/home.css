@@ -121,7 +121,6 @@ body[data-pack="walnut"] .chip.on .led{background:#8FC98B}
 .top-right{display:flex;align-items:center;gap:14px}
 .top .btn{padding:12px 15px;font-size:11px}
 @media(max-width:1080px){.nav{display:none}}
-@media(max-width:640px){.top .chip{display:none}.top .btn.tbook{display:none}}
 .burger{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:10px 4px}
 .burger span{width:25px;height:2.5px;border-radius:2px;background:var(--ink);transition:.3s}
 .burger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
